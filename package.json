@@ -1,0 +1,51 @@
+{
+  "name": "kalle-mern-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "KALLE Virtual Store \u2014 full MERN stack (MongoDB, Express, React, Node). Developed by Syed Muhammad Tayyab.",
+  "author": "Syed Muhammad Tayyab",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Syed-Muhammad-Tayyab/KALLE-MERN-Store.git"
+  },
+  "homepage": "https://github.com/Syed-Muhammad-Tayyab/KALLE-MERN-Store#readme",
+  "bugs": {
+    "url": "https://github.com/Syed-Muhammad-Tayyab/KALLE-MERN-Store/issues"
+  },
+  "keywords": [
+    "mern",
+    "mongodb",
+    "express",
+    "react",
+    "nodejs",
+    "ecommerce",
+    "store",
+    "techwear",
+    "vite",
+    "admin-dashboard",
+    "jwt"
+  ],
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "postinstall": "node scripts/setup-env.js",
+    "dev": "concurrently -n db,api,web -c green,cyan,magenta \"npm run db -w server\" \"npm run dev -w server\" \"npm run dev -w client\"",
+    "seed": "npm run seed -w server",
+    "build": "npm run build -w client",
+    "start": "concurrently -n db,app -c green,cyan \"npm run db -w server\" \"npm run start -w server\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  },
+  "engines": {
+    "node": ">=18.18"
+  },
+  "config": {
+    "mongodbMemoryServer": {
+      "disablePostinstall": "1"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+server/.mongo-data/
+server/uploads/products/upload-*
+*.log
+.DS_Store
+coverage/
+.vscode/*
+!.vscode/extensions.json
+.idea/
+Thumbs.db

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs>
+<radialGradient id="bg" cx="50%" cy="42%" r="70%"><stop offset="0" stop-color="#2c2f33"/><stop offset=".6" stop-color="#1a1c1f"/><stop offset="1" stop-color="#101113"/></radialGradient>
+<radialGradient id="shadow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#000" stop-opacity=".55"/><stop offset="1" stop-color="#000" stop-opacity="0"/></radialGradient>
+<filter id="soft" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="1.2"/></filter>
+<linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#868d95"/><stop offset="1" stop-color="#3f454c"/></linearGradient><linearGradient id="cap" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5d646c"/><stop offset="1" stop-color="#2d3237"/></linearGradient>
+</defs>
+<rect width="600" height="600" fill="url(#bg)"/>
+
+<ellipse cx="300" cy="470" rx="230" ry="26" fill="url(#shadow)"/>
+<path d="M230 260 C230 190 370 190 370 260" stroke="#4d535a" stroke-width="20" fill="none" stroke-linecap="round"/>
+<path d="M150 265 L450 265 C500 265 515 320 515 362 C515 410 495 460 450 460 L150 460 C105 460 85 410 85 362 C85 320 100 265 150 265Z" fill="url(#body)"/>
+<ellipse cx="135" cy="362" rx="45" ry="92" fill="url(#cap)"/>
+<ellipse cx="465" cy="362" rx="45" ry="92" fill="url(#cap)" transform="rotate(180 465 362)"/>
+<path d="M150 300 L450 300" stroke="#262a2e" stroke-width="5" stroke-linecap="round"/>
+<rect x="282" y="292" width="36" height="16" rx="3" fill="#15171a"/>
+<rect x="245" y="345" width="110" height="60" rx="10" fill="#565d65"/>
+<text x="300" y="382" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="5" fill="#16191c" text-anchor="middle">KALLE</text>
+<path d="M160 280 L440 280" stroke="#fff" stroke-opacity=".2" stroke-width="10" stroke-linecap="round" filter="url(#soft)"/>
+
+</svg>

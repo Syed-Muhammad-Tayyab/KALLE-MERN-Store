@@ -1,0 +1,39 @@
+# KALLE Virtual Store — CI · Developed by Syed Muhammad Tayyab
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build:
+    name: Install · Lint server · Build client (Node ${{ matrix.node }})
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        node: [18, 20, 22]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+          cache: npm
+
+      - name: Install workspaces
+        run: npm ci
+
+      - name: Syntax-check the API
+        run: |
+          for f in $(find server/src -name '*.js'); do node --check "$f"; done
+
+      - name: Build the React client
+        run: npm run build
+
+      - name: Smoke test — API boots and reports health
+        run: |
+          (cd server && PORT=5055 MONGO_URI=mongodb://127.0.0.1:1/ci node src/index.js &)
+          sleep 4
+          curl -fsS http://localhost:5055/api/health
