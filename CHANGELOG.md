@@ -14,3 +14,4 @@ All notable changes to **KALLE Virtual Store** are listed here.
 - Built-in MongoDB fallback so `npm install` → `npm run dev` works with nothing else installed
 - Self-hosted Michroma and Chakra Petch fonts
 - CI workflow, issue and PR templates, Dependabot
+- Custom animated KALLE header, footer and divider SVGs for the README

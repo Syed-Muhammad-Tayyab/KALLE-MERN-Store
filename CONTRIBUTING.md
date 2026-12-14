@@ -2,7 +2,7 @@
 
 # Contributing to KALLE Virtual Store
 
-Thanks for wanting to hang something new on the rail. ▚▞
+Thanks for wanting to hang something new on the rail. 🧥
 
 ## Getting set up
 

@@ -2,12 +2,10 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0e10,50:16191c,100:3dff6e&height=130&section=header&text=Developed%20by%20Syed%20Muhammad%20Tayyab&fontSize=22&fontColor=e9edf0&fontAlignY=38&desc=MERN%20%C2%B7%203D%20Virtual%20Store&descSize=14&descAlignY=60&descAlign=50&animation=fadeIn" width="100%" alt="Developed by Syed Muhammad Tayyab"/>
-
-<img src="docs/assets/banner.svg" width="100%" alt="KALLE Virtual Store banner"/>
+<img src="docs/assets/header.svg" width="100%" alt="KALLE Virtual Store — Developed by Syed Muhammad Tayyab"/>
 
 <a href="https://github.com/Syed-Muhammad-Tayyab/KALLE-MERN-Store">
-  <img src="https://readme-typing-svg.demolab.com?font=Chakra+Petch&weight=600&size=22&duration=2600&pause=700&color=3DFF6E&center=true&vCenter=true&width=760&lines=A+techwear+showroom+after+hours+%E2%96%9A%E2%96%9E;Drag+the+3D+rail.+Pull+a+jacket+off+the+hanger.;Real+bag+%C2%B7+real+checkout+%C2%B7+real+orders;MongoDB+%C2%B7+Express+%C2%B7+React+%C2%B7+Node;npm+install+%E2%86%92+npm+run+dev+%E2%86%92+done" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Chakra+Petch&weight=600&size=22&duration=2600&pause=700&color=3DFF6E&center=true&vCenter=true&width=760&lines=A+techwear+showroom+after+hours;Drag+the+3D+rail.+Pull+a+jacket+off+the+hanger.;Real+bag+%C2%B7+real+checkout+%C2%B7+real+orders;MongoDB+%C2%B7+Express+%C2%B7+React+%C2%B7+Node;npm+install+%E2%86%92+npm+run+dev+%E2%86%92+done" alt="Typing SVG"/>
 </a>
 
 <br/>
@@ -37,11 +35,11 @@
 
 </div>
 
----
+<p align="center"><img src="docs/assets/divider.svg" width="100%" alt=""/></p>
 
 <div align="center">
 
-### ▚▞ The rail in motion
+### 🎞️ The rail in motion
 
 <img src="docs/screenshots/00-rail-demo.gif" width="92%" alt="Dragging the 3D clothing rail and taking a jacket off it"/>
 
@@ -49,7 +47,7 @@
 
 </div>
 
----
+<p align="center"><img src="docs/assets/divider.svg" width="100%" alt=""/></p>
 
 <details>
 <summary><b>📑 Table of contents</b></summary>
@@ -75,7 +73,7 @@
 
 </details>
 
----
+<p align="center"><img src="docs/assets/divider.svg" width="100%" alt=""/></p>
 
 ## 🧥 About
 
@@ -89,7 +87,7 @@
 > [!TIP]
 > Two commands, nothing else to install: **`npm install`** then **`npm run dev`**.
 
----
+<p align="center"><img src="docs/assets/divider.svg" width="100%" alt=""/></p>
 
 ## ⚡ Quick start
 
@@ -116,7 +114,7 @@ Password  Admin@12345
 > [!NOTE]
 > On the very first run without a local MongoDB, the built-in database is downloaded once (watch the `[db]` lines in the terminal). After that it starts in seconds, and your data is kept in `server/.mongo-data`.
 
----
+<p align="center"><img src="docs/assets/divider.svg" width="100%" alt=""/></p>
 
 ## 📸 Screenshots
 
@@ -197,7 +195,7 @@ Password  Admin@12345
 
 </div>
 
----
+<p align="center"><img src="docs/assets/divider.svg" width="100%" alt=""/></p>
 
 ## ✨ Features
 
@@ -246,7 +244,7 @@ Password  Admin@12345
 </tr>
 </table>
 
----
+<p align="center"><img src="docs/assets/divider.svg" width="100%" alt=""/></p>
 
 ## 🧰 Tech stack
 
@@ -263,7 +261,7 @@ Password  Admin@12345
 | **Fonts** | Fontsource (Michroma, Chakra Petch) | Self-hosted, work offline |
 | **Tooling** | npm workspaces · concurrently · nodemon | One install, one command |
 
----
+<p align="center"><img src="docs/assets/divider.svg" width="100%" alt=""/></p>
 
 ## 🏗 Architecture
 
@@ -371,7 +369,7 @@ erDiagram
     }
 ```
 
----
+<p align="center"><img src="docs/assets/divider.svg" width="100%" alt=""/></p>
 
 ## 🔍 How it works
 
@@ -430,7 +428,7 @@ The bag sends only `productId`, `colourIndex`, `size` and `qty`. The server relo
 
 </details>
 
----
+<p align="center"><img src="docs/assets/divider.svg" width="100%" alt=""/></p>
 
 ## 🗂 Project structure
 
@@ -459,12 +457,12 @@ The bag sends only `productId`, `colourIndex`, `size` and `qty`. The server relo
 │       ├── 📁 context           # Auth · Cart · Toast
 │       └── 🎨 styles/global.css  # KALLE design system
 ├── 📁 docs
-│   ├── 📁 assets                # banner.svg
+│   ├── 📁 assets                # header · footer · divider SVGs
 │   └── 📁 screenshots           # README gallery
 └── 📁 .github                   # CI · issue / PR templates · Dependabot
 ```
 
----
+<p align="center"><img src="docs/assets/divider.svg" width="100%" alt=""/></p>
 
 ## 🎨 Design system
 
@@ -480,7 +478,7 @@ The bag sends only `productId`, `colourIndex`, `size` and `qty`. The server relo
 **Type:** *Michroma* for the wordmark and headings, *Chakra Petch* for everything else.
 **Motifs:** crop-mark corners, a 120 px grid fading into a spotlight, uppercase labels with wide tracking.
 
----
+<p align="center"><img src="docs/assets/divider.svg" width="100%" alt=""/></p>
 
 ## ⚙️ Configuration
 
@@ -495,7 +493,7 @@ The bag sends only `productId`, `colourIndex`, `size` and `qty`. The server relo
 | `ADMIN_NAME` / `ADMIN_EMAIL` / `ADMIN_PASSWORD` | Store Admin / admin@kalle.store / Admin@12345 | First admin, created on first start |
 | `CLIENT_URL` | `http://localhost:5173` | Allowed CORS origin(s), comma-separated |
 
----
+<p align="center"><img src="docs/assets/divider.svg" width="100%" alt=""/></p>
 
 ## 📜 Scripts
 
@@ -507,7 +505,7 @@ The bag sends only `productId`, `colourIndex`, `size` and `qty`. The server relo
 | `npm run build` | Builds the React app into `client/dist` |
 | `npm start` | Production: the API serves the built app on `:5000` |
 
----
+<p align="center"><img src="docs/assets/divider.svg" width="100%" alt=""/></p>
 
 ## 🔌 API reference
 
@@ -551,7 +549,7 @@ curl -X POST http://localhost:5000/api/auth/login \
 
 </details>
 
----
+<p align="center"><img src="docs/assets/divider.svg" width="100%" alt=""/></p>
 
 ## 🚀 Deployment
 
@@ -565,7 +563,7 @@ npm start          # API serves the app + /api on one port
 3. Deploy the repo to any Node host (Render, Railway, a VPS) with the build command `npm install && npm run build` and the start command `npm run start -w server`.
 4. Keep `server/uploads` on persistent storage, or move uploads to a cloud bucket.
 
----
+<p align="center"><img src="docs/assets/divider.svg" width="100%" alt=""/></p>
 
 ## 🗺 Roadmap
 
@@ -580,7 +578,7 @@ npm start          # API serves the app + /api on one port
 - [ ] Multiple images per product, and a 360° view
 - [ ] Discount codes
 
----
+<p align="center"><img src="docs/assets/divider.svg" width="100%" alt=""/></p>
 
 ## ❓ FAQ
 
@@ -609,13 +607,13 @@ npm start          # API serves the app + /api on one port
 <br/>Set <code>PORT=5050</code> in <code>server/.env</code> and start the client with <code>VITE_API_URL=http://localhost:5050</code>.
 </details>
 
----
+<p align="center"><img src="docs/assets/divider.svg" width="100%" alt=""/></p>
 
 ## 🤝 Contributing
 
 Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md), then open a pull request. To report a vulnerability privately, see [SECURITY.md](SECURITY.md).
 
----
+<p align="center"><img src="docs/assets/divider.svg" width="100%" alt=""/></p>
 
 ## 📄 License & credits
 
@@ -623,9 +621,9 @@ Released under the [MIT License](LICENSE) © 2026 **Syed Muhammad Tayyab**.
 
 - **KALLE** is a concept brand. Product renders were generated for this concept.
 - Fonts: [Michroma](https://fonts.google.com/specimen/Michroma) and [Chakra Petch](https://fonts.google.com/specimen/Chakra+Petch) (SIL Open Font License), via Fontsource.
-- README widgets: [capsule-render](https://github.com/kyechan99/capsule-render), [readme-typing-svg](https://github.com/DenverCoder1/readme-typing-svg), [shields.io](https://shields.io).
+- README widgets: custom KALLE header/footer SVGs, [readme-typing-svg](https://github.com/DenverCoder1/readme-typing-svg), [shields.io](https://shields.io).
 
----
+<p align="center"><img src="docs/assets/divider.svg" width="100%" alt=""/></p>
 
 ## 👨‍💻 Developer
 
@@ -643,4 +641,4 @@ Released under the [MIT License](LICENSE) © 2026 **Syed Muhammad Tayyab**.
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3dff6e,50:16191c,100:0d0e10&height=110&section=footer&text=Developed%20by%20Syed%20Muhammad%20Tayyab&fontSize=16&fontColor=e9edf0&fontAlignY=72" width="100%" alt="Footer"/>
+<img src="docs/assets/footer.svg" width="100%" alt="KALLE footer — Developed by Syed Muhammad Tayyab"/>
